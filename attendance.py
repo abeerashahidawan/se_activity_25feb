@@ -1,4 +1,4 @@
-students = ['alisaeed', 'AbeeraShahid', 'KhadijaZahra']
+students = ['alisaeed', 'AbeeraShahid', 'KhadijaZahra', 'areesha mumtaz branch']
 
 def show_attendance():
     print("Class Attendance List:")
